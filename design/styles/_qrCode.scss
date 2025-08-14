@@ -1,0 +1,42 @@
+body {
+  background-color: #383737;
+  font-family: Arial, sans-serif;
+
+  .main{
+    padding: 3rem 20%;
+    .heroContainer{
+      background-color: rgb(200, 211, 208);
+      .subContainer{
+        background-color: rgb(80, 144, 218);
+        padding: 1rem 0.5rem;
+        .qrContentContainer{
+          background-color: rgb(236, 242, 247);
+          display: flex;
+          flex-direction: column;
+          .qrTitle{
+            text-align: center;
+           
+
+
+          }
+          .qrParagraph{
+            text-align: center;
+          }
+
+        }
+      }
+    }
+  }
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+
+  a {
+    color: hsl(228, 45%, 44%);
+    &:hover {
+      color: hsl(0, 60%, 50%);
+    }
+  }
+}

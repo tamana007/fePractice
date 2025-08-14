@@ -1,0 +1,38 @@
+body {
+  background-color: #383737;
+  font-family: Arial, sans-serif;
+}
+body .main {
+  padding: 3rem 20%;
+}
+body .main .heroContainer {
+  background-color: rgb(200, 211, 208);
+}
+body .main .heroContainer .subContainer {
+  background-color: rgb(80, 144, 218);
+  padding: 1rem 0.5rem;
+}
+body .main .heroContainer .subContainer .qrContentContainer {
+  background-color: rgb(236, 242, 247);
+  display: flex;
+  flex-direction: column;
+}
+body .main .heroContainer .subContainer .qrContentContainer .qrTitle {
+  text-align: center;
+}
+body .main .heroContainer .subContainer .qrContentContainer .qrParagraph {
+  text-align: center;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+.attribution a:hover {
+  color: hsl(0, 60%, 50%);
+}
+
+/*# sourceMappingURL=qrCode.css.map */
